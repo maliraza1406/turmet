@@ -14,7 +14,7 @@ Turmet is a travel‑oriented web app that helps users browse destinations, expl
 ## How to Use
 1. Clone or download this repository:  
    ```bash
-   git clone https://github.com/Muhammad-Ali-16/turmet.git
+   git clone https://github.com/maliraza1406/turmet.git
    ```  
 2. Install dependencies (Node.js packages):  
    ```bash
@@ -34,4 +34,4 @@ Turmet is a travel‑oriented web app that helps users browse destinations, expl
 - Assets (images, icons) — for destinations, backgrounds, UI elements  
 
 ## Author
-Muhammad Ali — [GitHub Profile](https://github.com/Muhammad-Ali-16)
+Muhammad Ali — [GitHub Profile](https://github.com/maliraza1406)
